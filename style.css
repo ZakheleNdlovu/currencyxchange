@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #007749 0%, #00144d 50%, #de3831 100%);
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.last-updated {
+    background: rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.zar-value {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #FFB81C;
+    text-shadow: 0 0 10px rgba(255, 184, 28, 0.5);
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.search-box {
+    display: flex;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    padding: 12px 20px;
+    color: #fff;
+    width: 250px;
+}
+
+.search-box input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-box button {
+    background: #FFB81C;
+    border: none;
+    padding: 12px 20px;
+    color: #00144d;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.search-box button:hover {
+    background: #ffcc5c;
+}
+
+.filter-btn {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    backdrop-filter: blur(5px);
+}
+
+.filter-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.filter-btn.active {
+    background: #FFB81C;
+    color: #00144d;
+    border-color: #FFB81C;
+    font-weight: bold;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px;
+    min-width: 200px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.stat-card h3 {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.stat-card p {
+    font-size: 1.8rem;
+    color: #FFB81C;
+    font-weight: bold;
+}
+
+.table-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    color: #FFB81C;
+    font-weight: 600;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+th:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+th i {
+    margin-left: 5px;
+    font-size: 0.8rem;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.currency-flag {
+    width: 30px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+    border-radius: 2px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+}
+
+.currency-code {
+    font-weight: bold;
+    color: #FFB81C;
+}
+
+.currency-name {
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.exchange-rate {
+    font-weight: bold;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    font-size: 1.2rem;
+}
+
+.error {
+    text-align: center;
+    color: #ff6b6b;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+    .stats {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 10px 5px;
+        font-size: 0.9rem;
+    }
+
+    .search-box input {
+        width: 150px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .zar-value {
+        font-size: 2.5rem;
+    }
+}
+
+/* South African theme elements */
+.sa-flag-colors {
+    height: 8px;
+    background: linear-gradient(90deg, #000 0%, #FFB81C 25%, #FFFFFF 50%, #007749 75%, #DE3831 100%);
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.springbok {
+    font-size: 2rem;
+    margin: 0 10px;
+    color: #FFB81C;
+}
